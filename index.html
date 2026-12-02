@@ -1,0 +1,1855 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neisya Nur Qoyimah — Portfolio</title>
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top Reading Hairline -->
+    <div id="scrollProgress"></div>
+
+    <!-- Minimal Preloader -->
+    <div id="preloader">
+        <div class="preloader-box">
+            <div class="preloader-wordmark">Neisya<span>.</span></div>
+            <div class="preloader-track">
+                <div class="preloader-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Welcome Toast -->
+    <div id="toastNotice">
+        <i class='bx bx-check-circle fs-5' style="color: #93c5fd;"></i>
+        <span data-i18n="toast.welcome">Welcome to Neisya Nur Qoyimah's Portfolio</span>
+    </div>
+
+    <!-- Cookie Consent -->
+    <div class="cookie-notice" id="cookieNotice">
+        <p data-i18n="cookie.text">This website uses cookies to ensure a smooth browsing experience.</p>
+        <button type="button" class="btn-editorial-primary py-2 px-3 flex-shrink-0" style="font-size: 0.78rem;" id="cookieAcceptBtn" data-i18n="cookie.btn">Got it</button>
+    </div>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar navbar-expand-lg fixed-top site-nav" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand brand-mark" href="#home">
+                Neisya<span class="brand-square"></span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <i class='bx bx-menu fs-2'></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+                    <li class="nav-item"><a class="nav-link active" href="#home" data-i18n="nav.home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav.about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education" data-i18n="nav.education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#organization" data-i18n="nav.experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills" data-i18n="nav.skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio" data-i18n="nav.projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certificates" data-i18n="nav.achievements">Achievements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+                    <div class="lang-toggle">
+                        <button type="button" id="btn-en" class="active" onclick="setLanguage('en')">EN</button>
+                        <button type="button" id="btn-id" onclick="setLanguage('id')">ID</button>
+                    </div>
+                    <a href="#contact" class="btn-editorial-red py-2 px-3 d-none d-xl-inline-flex" style="font-size: 0.84rem;">
+                        <span data-i18n="nav.cta">Let's Talk</span> <i class='bx bx-right-arrow-alt'></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-editorial" id="home">
+        <div class="hero-bg-grid"></div>
+
+        <div class="container position-relative">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7" data-reveal="left">
+                    <h1 class="hero-headline" data-i18n="hero.headline">
+                        Hi, I'm Neisya<br>
+                        <span class="font-editorial">Creative</span> Designer &amp; Developer
+                    </h1>
+
+                    <div class="hero-typed-row">
+                        <span class="typed-role"></span>
+                    </div>
+
+                    <p class="hero-bio" data-i18n="hero.bio">
+                        A final-year (7th semester) Informatics Education student at Universitas Trunojoyo Madura, currently completing my undergraduate thesis with hands-on experience in Graphic Design, UI/UX Design, and Full-Stack Web Development. Combining visual creativity
+                        with technical expertise in HTML, CSS, JavaScript, React.js, PHP, Python, and AI/Computer Vision to build functional, engaging, and user-centered digital products.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#" class="btn-editorial-primary open-cv-trigger">
+                            <i class='bx bx-file'></i> <span data-i18n="hero.cv">View My CV</span>
+                        </a>
+                        <a href="#portfolio" class="btn-editorial-outline">
+                            <span data-i18n="hero.explore">Explore Works</span> <i class='bx bx-down-arrow-alt'></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://www.instagram.com/nsyanq__/" target="_blank" rel="noopener" class="social-square red-hover" title="Instagram" aria-label="Instagram">
+                            <i class='bx bxl-instagram'></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/neisya-nur-qoyimah-b9a3a0296/" target="_blank" rel="noopener" class="social-square" title="LinkedIn" aria-label="LinkedIn">
+                            <i class='bx bxl-linkedin'></i>
+                        </a>
+                        <a href="https://github.com/neisyanq" target="_blank" rel="noopener" class="social-square" title="GitHub" aria-label="GitHub">
+                            <i class='bx bxl-github'></i>
+                        </a>
+                        <a href="mailto:nesya271205@gmail.com" class="social-square red-hover" title="Email" aria-label="Email">
+                            <i class='bx bx-envelope'></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-5" data-reveal="right" data-delay="120">
+                    <div class="portrait-stage">
+                        <div class="portrait-backdrop-card"></div>
+                        <div class="portrait-frame">
+                            <div class="portrait-img-box">
+                                <img src="./img/aku.png" alt="Neisya Nur Qoyimah">
+                            </div>
+                            <div class="portrait-caption-bar">
+                                <span><strong>Neisya Nur Qoyimah</strong></span>
+                                <span class="portrait-red-tag" data-i18n="hero.collab">Open to Collab</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DISCIPLINE TICKER ==================== -->
+    <div class="discipline-ticker">
+        <div class="ticker-track">
+            <div class="ticker-group">
+                <span data-i18n="tick.1">Graphic Design</span><span class="ticker-sep"></span>
+                <span data-i18n="tick.2">UI/UX Design</span><span class="ticker-sep sky"></span>
+                <span data-i18n="tick.3">Full-Stack Web Development</span><span class="ticker-sep"></span>
+                <span data-i18n="tick.4">AI &amp; Computer Vision</span><span class="ticker-sep sky"></span>
+                <span data-i18n="tick.5">Packaging &amp; Branding</span><span class="ticker-sep"></span>
+                <span data-i18n="tick.6">3D Blender Animation</span><span class="ticker-sep sky"></span>
+            </div>
+            <div class="ticker-group" aria-hidden="true">
+                <span data-i18n="tick.1">Graphic Design</span><span class="ticker-sep"></span>
+                <span data-i18n="tick.2">UI/UX Design</span><span class="ticker-sep sky"></span>
+                <span data-i18n="tick.3">Full-Stack Web Development</span><span class="ticker-sep"></span>
+                <span data-i18n="tick.4">AI &amp; Computer Vision</span><span class="ticker-sep sky"></span>
+                <span data-i18n="tick.5">Packaging &amp; Branding</span><span class="ticker-sep"></span>
+                <span data-i18n="tick.6">3D Blender Animation</span><span class="ticker-sep sky"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="section-space" id="about">
+        <div class="container">
+            <div class="section-head" data-reveal="up">
+                <div>
+                    <h2 class="section-title-main" data-i18n="about.title">About <span class="font-editorial">Me</span></h2>
+                </div>
+                <p class="section-lead" data-i18n="about.lead">
+                    Graphic design, UI/UX, full-stack web development, and intelligent systems.
+                </p>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-7" data-reveal="up">
+                    <div class="about-story-box">
+                        <h3 class="mb-3" style="font-size: 1.45rem;" data-i18n="about.heading">
+                            Background &amp; Professional Profile
+                        </h3>
+                        <p class="mb-3" data-i18n="about.p1">
+                            I am a final-year (7th semester) Informatics Education student at Universitas Trunojoyo Madura currently completing my undergraduate thesis, with strong experience across Graphic Design, UI/UX Design, and Web Development. With a vocational Multimedia
+                            background and hands-on involvement in numerous digital product projects, I combine visual creativity using Canva, CorelDRAW, Adobe Illustrator, and Figma with full-stack engineering in HTML, CSS, JavaScript, React.js, PHP,
+                            Python, and MySQL.
+                        </p>
+                        <p class="mb-0" data-i18n="about.p2">
+                            I also actively explore Artificial Intelligence (AI)—particularly Computer Vision and data processing—through smart system projects. Adaptive, creative, and eager to keep learning, I work effectively both independently and within cross-functional teams
+                            to deliver innovative, user-oriented digital solutions aligned with industry needs.
+                        </p>
+
+                        <div class="focus-chips">
+                            <span class="focus-chip" data-i18n="chip.1">Graphic &amp; Print Design</span>
+                            <span class="focus-chip" data-i18n="chip.2">UI/UX Design (Figma)</span>
+                            <span class="focus-chip" data-i18n="chip.3">Full-Stack Web Development</span>
+                            <span class="focus-chip" data-i18n="chip.4">AI &amp; Computer Vision</span>
+                            <span class="focus-chip" data-i18n="chip.5">3D &amp; Interactive Media</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5" data-reveal="up" data-delay="120">
+                    <div class="row g-3 h-100">
+                        <div class="col-sm-6">
+                            <div class="metric-card dark-blue">
+                                <div class="metric-val">
+                                    <span class="stat-counter" data-target="27">0</span><span class="accent-plus">+</span>
+                                </div>
+                                <p class="metric-label" data-i18n="stat.projects">Projects Completed</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="metric-card">
+                                <div class="metric-val">
+                                    <span class="stat-counter" data-target="21">0</span><span class="accent-plus">+</span>
+                                </div>
+                                <p class="metric-label" data-i18n="stat.tools">Tools &amp; Technologies</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="metric-card">
+                                <div class="metric-val">
+                                    <span class="stat-counter" data-target="14">0</span><span class="accent-plus">+</span>
+                                </div>
+                                <p class="metric-label" data-i18n="stat.roles">Roles &amp; Organizations</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="metric-card d-flex flex-column justify-content-between" style="background: var(--red-tint); border-color: var(--red-border);">
+                                <div>
+                                    <h5 class="mb-1" style="font-size: 1rem;" data-i18n="stat.openTitle">Open for Projects</h5>
+                                    <p class="small mb-3" style="color: var(--text-secondary);" data-i18n="stat.openDesc">Design, UI/UX &amp; web collaborations.</p>
+                                </div>
+                                <div>
+                                    <a href="#contact" class="btn-editorial-red py-2 px-3" style="font-size: 0.82rem;">
+                                        <span data-i18n="stat.hire">Hire Me</span> <i class='bx bx-right-arrow-alt'></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section class="section-space section-ice" id="education">
+        <div class="container">
+            <div class="section-head" data-reveal="up">
+                <div>
+                    <h2 class="section-title-main" data-i18n="edu.title">My <span class="font-editorial">Education</span></h2>
+                </div>
+                <p class="section-lead" data-i18n="edu.lead">
+                    From foundational arts and vocational multimedia to Informatics Education.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-reveal="up">
+                    <div class="edu-card">
+                        <div class="edu-card-top">
+                            <div class="edu-logo-frame">
+                                <img src="img/smp.svg" alt="SMP Logo" loading="lazy" decoding="async">
+                            </div>
+                            <span class="edu-period">2017 – 2020</span>
+                        </div>
+                        <h4 data-i18n="edu.1.title">State Junior High School 2 Winongan, Pasuruan</h4>
+                        <span class="edu-sub" data-i18n="edu.1.sub">Arts &amp; Crafts</span>
+                        <p data-i18n="edu.1.desc">
+                            Developed a strong interest in Arts and Crafts, actively drawing and painting through diverse techniques and media. This early foundation sparked a lasting commitment to visual design and creative expression.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-reveal="up" data-delay="90">
+                    <div class="edu-card">
+                        <div class="edu-card-top">
+                            <div class="edu-logo-frame">
+                                <img src="img/smk.svg" alt="SMK Logo" loading="lazy" decoding="async">
+                            </div>
+                            <span class="edu-period">2020 – 2023</span>
+                        </div>
+                        <h4 data-i18n="edu.2.title">SMK Ma'arif NU Prambon Sidoarjo</h4>
+                        <span class="edu-sub" data-i18n="edu.2.sub">Multimedia Major</span>
+                        <p data-i18n="edu.2.desc">
+                            Vocational High School Multimedia graduate with hands-on experience across Canva, CorelDRAW, Adobe Illustrator, After Effects, Adobe Premiere, Dreamweaver, Adobe Flash, Balsamiq, and Blender 3D through active creative production projects.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-12" data-reveal="up" data-delay="180">
+                    <div class="edu-card is-current">
+                        <div class="edu-card-top">
+                            <div class="edu-logo-frame">
+                                <img src="img/utm.jpg" alt="UTM Logo" loading="lazy" decoding="async">
+                            </div>
+                            <span class="edu-period red-badge" data-i18n="edu.3.period">2023 – Present</span>
+                        </div>
+                        <h4 data-i18n="edu.3.title">Universitas Trunojoyo Madura</h4>
+                        <span class="edu-sub" data-i18n="edu.3.sub">S1 Informatics Education (Semester 7)</span>
+                        <p data-i18n="edu.3.desc">
+                            Integrating educational science with information technology through web programming, application development, UI/UX design, multimedia, and AI/Computer Vision projects. Active in campus organizations, practicum mentoring, teaching practice, and faculty
+                            research.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE SECTION ==================== -->
+    <section class="section-space" id="organization">
+        <div class="container">
+            <div class="section-head" data-reveal="up">
+                <div>
+                    <h2 class="section-title-main" data-i18n="exp.title">My <span class="font-editorial">Experience</span></h2>
+                </div>
+                <p class="section-lead" data-i18n="exp.lead">
+                    Teaching practice, faculty research, practicum mentoring, internships, freelance work, and organizations.
+                </p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="editorial-filters" data-reveal="up">
+                <button type="button" class="filter-tab exp-filter-btn active" data-filter="all" data-i18n="exp.f.all">All (14)</button>
+                <button type="button" class="filter-tab exp-filter-btn" data-filter="internship" data-i18n="exp.f.internship">Internship</button>
+                <button type="button" class="filter-tab exp-filter-btn" data-filter="academic" data-i18n="exp.f.academic">Academic &amp; Training</button>
+                <button type="button" class="filter-tab exp-filter-btn" data-filter="organization" data-i18n="exp.f.organization">Organization</button>
+                <button type="button" class="filter-tab exp-filter-btn" data-filter="freelance" data-i18n="exp.f.freelance">Freelance</button>
+                <button type="button" class="filter-tab exp-filter-btn" data-filter="volunteer" data-i18n="exp.f.volunteer">Volunteer</button>
+            </div>
+
+            <div class="row g-4" data-reveal="up">
+                <!-- TOP 3 VISIBLE BY DEFAULT -->
+
+                <!-- 1: Praktik Lapangan Persekolahan (PLP) — Placed Before Riset Dosen -->
+                <div class="col-lg-4 col-md-6 exp-item" data-category="academic">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/utm.jpg" alt="PLP SMPN 2 Kamal" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag is-red" data-i18n="exp.1.tag">Teaching Practice</span>
+                                    <span class="exp-date-txt" data-i18n="exp.1.date">15 Nov – 2 Dec 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.1.title">School Field Teaching Practice (PLP) – Informatics</h4>
+                        <span class="exp-place" data-i18n="exp.1.place">SMPN 2 Kamal • On-site</span>
+                        <p data-i18n="exp.1.desc">
+                            Completed School Field Teaching Practice (PLP) as a student teacher for Informatics at the junior high school level. Prepared and delivered interactive lessons covering Microsoft Excel, website-based learning media, computer networking fundamentals, and
+                            basic network security while utilizing educational technology to strengthen students' digital literacy.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2: Undergraduate Research Assistant (Riset Dosen) -->
+                <div class="col-lg-4 col-md-6 exp-item" data-category="academic">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/utm.jpg" alt="Universitas Trunojoyo Madura" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag is-red" data-i18n="exp.2.tag">Research Assistant</span>
+                                    <span class="exp-date-txt" data-i18n="exp.2.date">1 Aug – 2 Dec 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.2.title">Undergraduate Research Assistant | UI/UX, Front-End &amp; Back-End</h4>
+                        <span class="exp-place" data-i18n="exp.2.place">FKIP Universitas Trunojoyo Madura • Hybrid</span>
+                        <p data-i18n="exp.2.desc">
+                            Contributed as an Undergraduate Research Assistant in a faculty-led research project, serving as UI/UX Designer (Figma) and Full-Stack Web Developer. Handled requirements analysis, database design, Front-End and Back-End feature development, system integration,
+                            testing, documentation, and evaluation using React.js, JavaScript, CSS, Python, MySQL, and Laragon.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 3: Database Practicum Assistant -->
+                <div class="col-lg-4 col-md-6 exp-item" data-category="academic">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/utm.jpg" alt="UTM Logo" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag is-red" data-i18n="exp.3.tag">Practicum Assistant</span>
+                                    <span class="exp-date-txt" data-i18n="exp.3.date">27 Aug – 1 Dec 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.3.title">Database Practicum Assistant</h4>
+                        <span class="exp-place" data-i18n="exp.3.place">FKIP Universitas Trunojoyo Madura • On-site</span>
+                        <p data-i18n="exp.3.desc">
+                            Guided undergraduate students in Database Practicum sessions covering relational database design, Entity-Relationship Diagram (ERD) modeling, and database implementation using MySQL and Laragon. Assisted with table creation, normalization, SQL query execution,
+                            troubleshooting, and evaluated weekly practicum assignments.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- EXTRA 11 ITEMS -->
+
+                <!-- 4: LPPM UTM -->
+                <div class="col-lg-4 col-md-6 exp-item exp-extra" data-category="internship">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/logo lppm.png" alt="LPPM UTM" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag is-red" data-i18n="exp.4.tag">Internship</span>
+                                    <span class="exp-date-txt" data-i18n="exp.4.date">9 Feb 2026 – Present</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.4.title">Video Content &amp; Publication</h4>
+                        <span class="exp-place" data-i18n="exp.4.place">LPPM Universitas Trunojoyo Madura • Hybrid</span>
+                        <p data-i18n="exp.4.desc">
+                            During my internship, I was responsible for creating various visual content designs for publications, such as posters, pamphlets, flyers, and national day content on social media. I also edited videos for promotional and documentation purposes, and contributed
+                            to designing lanyards and other visual materials to improve institutional publication quality and consistency.
+                        </p>
+                        <div class="exp-thumbs">
+                            <img src="img/lppm1.jpg" alt="LPPM 1" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/lppm2.jpg" alt="LPPM 2" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/lppm3.jpg" alt="LPPM 3" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5: Animation Engineering Practicum Assistant -->
+                <div class="col-lg-4 col-md-6 exp-item exp-extra" data-category="academic">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/utm.jpg" alt="UTM Logo" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag is-red" data-i18n="exp.5.tag">Practicum Assistant</span>
+                                    <span class="exp-date-txt" data-i18n="exp.5.date">9 Feb – 24 Jul 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.5.title">Animation Engineering Practicum Assistant</h4>
+                        <span class="exp-place" data-i18n="exp.5.place">FKIP Universitas Trunojoyo Madura</span>
+                        <p data-i18n="exp.5.desc">
+                            Mentored fourth-semester students in 3D design and animation practicums using Blender. Authored practicum modules, created evaluation assignments, and graded student animation deliverables.
+                        </p>
+                        <div class="exp-thumbs">
+                            <img src="img/Praktikum Teknik Animasi1.jpg" alt="Practicum 1" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/Praktikum Teknik Animasi2.jpg" alt="Practicum 2" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/Praktikum Teknik Animasi3.jpg" alt="Practicum 3" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6: Secretary Humas Kominfo IKAMASDA -->
+                <div class="col-lg-4 col-md-6 exp-item exp-extra" data-category="organization">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/ikamasda.png" alt="IKAMASDA UTM" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag" data-i18n="exp.6.tag">Leadership</span>
+                                    <span class="exp-date-txt">2024 – 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.6.title">Secretary of Public Relations &amp; Info Comm (HUKOM)</h4>
+                        <span class="exp-place">IKAMASDA UTM</span>
+                        <p data-i18n="exp.6.desc">
+                            Managed activity report documentation and structured communication strategies. Oversaw IKAMASDA's social media development, visual templates, and scheduled publication workflows.
+                        </p>
+                        <div class="exp-thumbs">
+                            <img src="img/ss1.png" alt="IKAMASDA 1" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/ikamasdaa2.jpeg" alt="IKAMASDA 2" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/ss2.png" alt="IKAMASDA 3" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7: Wahana Visi -->
+                <div class="col-lg-4 col-md-6 exp-item exp-extra" data-category="volunteer">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/visi5.png" alt="Wahana Visi" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag" data-i18n="exp.7.tag">Volunteer</span>
+                                    <span class="exp-date-txt" data-i18n="exp.7.date">27 Sep 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.7.title">River Clean-Up Volunteer</h4>
+                        <span class="exp-place">Wahana Visi Indonesia • Surabaya</span>
+                        <p data-i18n="exp.7.desc">
+                            Collaborated with the Wahana Visi volunteer team to raise environmental awareness and execute river waste collection and sorting in Surabaya.
+                        </p>
+                        <div class="exp-thumbs">
+                            <img src="img/v4.jpg" alt="River Clean-Up 1" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/v3.jpg" alt="River Clean-Up 2" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/v1.jpg" alt="River Clean-Up 3" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8: Youth Ranger -->
+                <div class="col-lg-4 col-md-6 exp-item exp-extra" data-category="organization">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/yri.png" alt="Youth Ranger" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag" data-i18n="exp.8.tag">Organization</span>
+                                    <span class="exp-date-txt">2024 – 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.8.title">Creative Staff</h4>
+                        <span class="exp-place">Youth Ranger District Jawa</span>
+                        <p data-i18n="exp.8.desc">
+                            Designed promotional, educational, and branding visual materials including Instagram Feeds, Carousels, and campaign graphics aligned with organizational identity using Canva and Figma.
+                        </p>
+                        <div class="exp-thumbs">
+                            <img src="img/yri2.jpg" alt="YRI 1" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/yri3.png" alt="YRI 2" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/yri4.png" alt="YRI 3" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9: Community Service & Teaching -->
+                <div class="col-lg-4 col-md-6 exp-item exp-extra" data-category="volunteer">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/ikamasda.png" alt="IKAMASDA" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag" data-i18n="exp.9.tag">Volunteer</span>
+                                    <span class="exp-date-txt" data-i18n="exp.9.date">Dec 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.9.title">Community Service &amp; Teaching</h4>
+                        <span class="exp-place">IKAMASDA UTM • Simo Angin-Angin, Sidoarjo</span>
+                        <p data-i18n="exp.9.desc">
+                            Served on the IKAMASDA Community Service &amp; Teaching committee. Taught 6th-grade elementary students during the morning session to boost learning motivation, followed by village empowerment activities in the evening.
+                        </p>
+                        <div class="exp-thumbs">
+                            <img src="img/mengajar1.JPG" alt="Teaching 1" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/sertif1.png" alt="Teaching Cert" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/mengajar2.jpg" alt="Teaching 2" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10: Staff of KOMINFO -->
+                <div class="col-lg-4 col-md-6 exp-item exp-extra" data-category="organization">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/ikamasda.png" alt="IKAMASDA" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag" data-i18n="exp.10.tag">Organization</span>
+                                    <span class="exp-date-txt">2023 – 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.10.title">Staff of KOMINFO</h4>
+                        <span class="exp-place">IKAMASDA UTM</span>
+                        <p data-i18n="exp.10.desc">
+                            Managed IKAMASDA's social media presence by designing monthly Instagram feeds, event pamphlets, and promotional communication assets on schedule.
+                        </p>
+                        <div class="exp-thumbs">
+                            <img src="img/raker1.JPG" alt="Raker" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/49.png" alt="Event" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/ikamasda2.JPG" alt="Team" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11: Printing Warna-Warni -->
+                <div class="col-lg-4 col-md-6 exp-item exp-extra" data-category="freelance">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/print2.png" alt="Printing Warna-Warni" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag is-red" data-i18n="exp.11.tag">Freelance</span>
+                                    <span class="exp-date-txt" data-i18n="exp.11.date">Aug 2022 – Mar 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.11.title">Graphic Designer</h4>
+                        <span class="exp-place">Printing Warna-Warni Sumba Barat</span>
+                        <p data-i18n="exp.11.desc">
+                            Worked remotely designing print collateral including invitations, BPPD banners, logos, posters, pamphlets, and brochures while meeting tight production deadlines.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 12: Printing Dewarna -->
+                <div class="col-lg-4 col-md-6 exp-item exp-extra" data-category="freelance">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/print.png" alt="Printing Dewarna" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag is-red" data-i18n="exp.12.tag">Freelance</span>
+                                    <span class="exp-date-txt" data-i18n="exp.12.date">Aug 2022 – Feb 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.12.title">Graphic Designer</h4>
+                        <span class="exp-place">Printing Dewarna</span>
+                        <p data-i18n="exp.12.desc">
+                            Concurrently served as a remote freelance graphic designer for Printing Warna-Warni's second branch, producing invitations, banners, posters, pamphlets, and brochures.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 13: UPT Designer Training -->
+                <div class="col-lg-4 col-md-6 exp-item exp-extra" data-category="academic">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/jatim.png" alt="Jatim" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag" data-i18n="exp.13.tag">Training</span>
+                                    <span class="exp-date-txt" data-i18n="exp.13.date">Jun – Jul 2022</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.13.title">Designer Training (Logo &amp; Packaging)</h4>
+                        <span class="exp-place">UPT. PTKK Dinas Pendidikan Prov. Jawa Timur</span>
+                        <p data-i18n="exp.13.desc">
+                            Represented school in an intensive East Java Provincial Education Department training on brand logo design in Adobe Illustrator and packaging mockups in Adobe Photoshop.
+                        </p>
+                        <div class="exp-thumbs">
+                            <img src="img/upt2.jpg" alt="UPT 1" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/upt.jpg" alt="UPT 2" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                            <img src="img/upt3.jpg" alt="UPT 3" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 14: Maja FM -->
+                <div class="col-lg-4 col-md-6 exp-item exp-extra" data-category="internship">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <div class="exp-org-meta">
+                                <div class="exp-logo">
+                                    <img src="img/majafmmjk.png" alt="Maja FM" loading="lazy" decoding="async">
+                                </div>
+                                <div>
+                                    <span class="exp-tag" data-i18n="exp.14.tag">Internship</span>
+                                    <span class="exp-date-txt" data-i18n="exp.14.date">Feb – May 2022</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 data-i18n="exp.14.title">Graphic Design &amp; Social Media</h4>
+                        <span class="exp-place">PT. Radio Majapari Indah Suara Mojokerto</span>
+                        <p data-i18n="exp.14.desc">
+                            Typed and edited broadcast news scripts, designed Maja FM Instagram informational feeds, and learned radio recording and broadcast audio editing workflows.
+                        </p>
+                        <div class="exp-thumbs">
+                            <img src="img/magangmaja.jpg" alt="Maja FM" class="exp-thumb-img" loading="lazy" decoding="async" onclick="openImageModal(this)">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progressive Expand Button -->
+            <div class="text-center mt-5">
+                <button type="button" class="btn-expand-bar" id="toggleExpBtn">
+                    <span class="expand-label">View All Experiences</span>
+                    <span class="expand-count">+11 More</span>
+                    <i class='bx bx-chevron-down'></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="section-space section-ice" id="skills">
+        <div class="container">
+            <div class="section-head" data-reveal="up">
+                <div>
+                    <h2 class="section-title-main" data-i18n="skills.title">Tools &amp; <span class="font-editorial">Skills</span></h2>
+                </div>
+                <p class="section-lead" data-i18n="skills.lead">
+                    Software, development stack, and soft skills I work with.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-7" data-reveal="up">
+                    <div class="skills-board">
+                        <div class="skills-board-head">
+                            <h3 data-i18n="skills.hardTitle">Hard Skills &amp; Software</h3>
+                            <span class="skills-pill-count" data-i18n="skills.hardCount">21 Tools</span>
+                        </div>
+                        <div class="tools-grid">
+                            <div class="tool-card"><img src="img/corel.png" alt="CorelDRAW" loading="lazy" decoding="async"><span>CorelDRAW</span></div>
+                            <div class="tool-card"><img src="img/canva.png" alt="Canva" loading="lazy" decoding="async"><span>Canva</span></div>
+                            <div class="tool-card"><img src="img/ai.png" alt="Illustrator" loading="lazy" decoding="async"><span>Illustrator</span></div>
+                            <div class="tool-card"><img src="img/ae.png" alt="After Effects" loading="lazy" decoding="async"><span>After Effects</span></div>
+                            <div class="tool-card"><img src="img/pr.png" alt="Premiere" loading="lazy" decoding="async"><span>Premiere</span></div>
+                            <div class="tool-card"><img src="img/ps.png" alt="Photoshop" loading="lazy" decoding="async"><span>Photoshop</span></div>
+                            <div class="tool-card"><img src="img/blend.png" alt="Blender 3D" loading="lazy" decoding="async"><span>Blender 3D</span></div>
+                            <div class="tool-card"><img src="img/Unity-.png" alt="Unity" loading="lazy" decoding="async"><span>Unity</span></div>
+                            <div class="tool-card"><img src="img/figma.png" alt="Figma" loading="lazy" decoding="async"><span>Figma</span></div>
+                            <div class="tool-card"><img src="img/capcut.png" alt="CapCut" loading="lazy" decoding="async"><span>CapCut</span></div>
+                            <div class="tool-card"><img src="img/ibis.png" alt="Ibis Paint" loading="lazy" decoding="async"><span>Ibis Paint</span></div>
+                            <div class="tool-card"><img src="img/vscode.png" alt="VS Code" loading="lazy" decoding="async"><span>VS Code</span></div>
+                            <div class="tool-card"><img src="img/word.png" alt="MS Word" loading="lazy" decoding="async"><span>MS Word</span></div>
+                            <div class="tool-card"><img src="img/excle.png" alt="MS Excel" loading="lazy" decoding="async"><span>MS Excel</span></div>
+                            <div class="tool-card"><img src="img/ppt.png" alt="PowerPoint" loading="lazy" decoding="async"><span>PowerPoint</span></div>
+                            <div class="tool-card"><img src="img/html.png" alt="HTML5" loading="lazy" decoding="async"><span>HTML5</span></div>
+                            <div class="tool-card"><img src="img/css.png" alt="CSS3" loading="lazy" decoding="async"><span>CSS3</span></div>
+                            <div class="tool-card"><img src="img/js.png" alt="JavaScript" loading="lazy" decoding="async"><span>JavaScript</span></div>
+                            <div class="tool-card"><img src="img/php.png" alt="PHP" loading="lazy" decoding="async"><span>PHP</span></div>
+                            <div class="tool-card"><img src="img/mysql_.png" alt="MySQL" loading="lazy" decoding="async"><span>MySQL</span></div>
+                            <div class="tool-card"><img src="img/react js.png" alt="React.js" loading="lazy" decoding="async"><span>React.js</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5" data-reveal="up" data-delay="120">
+                    <div class="skills-board">
+                        <div class="skills-board-head">
+                            <h3 data-i18n="skills.softTitle">Soft Skills</h3>
+                            <span class="skills-pill-count" data-i18n="skills.softCount">6 Strengths</span>
+                        </div>
+                        <div class="soft-grid">
+                            <div class="soft-card">
+                                <i class='bx bxs-group'></i>
+                                <h4 data-i18n="soft.1.t">Teamwork</h4>
+                                <p data-i18n="soft.1.d">Cross-functional collaboration across organizations and project teams.</p>
+                            </div>
+                            <div class="soft-card">
+                                <i class='bx bxs-microphone-alt'></i>
+                                <h4 data-i18n="soft.2.t">Communication</h4>
+                                <p data-i18n="soft.2.d">Clear articulation for client briefs, teaching, and presentations.</p>
+                            </div>
+                            <div class="soft-card">
+                                <i class='bx bxs-brain'></i>
+                                <h4 data-i18n="soft.3.t">Creative Thinking</h4>
+                                <p data-i18n="soft.3.d">Translating complex concepts into intuitive visual narratives.</p>
+                            </div>
+                            <div class="soft-card">
+                                <i class='bx bxs-user-check'></i>
+                                <h4 data-i18n="soft.4.t">Adaptability</h4>
+                                <p data-i18n="soft.4.d">Quick transition across design tools, codebases, and print specs.</p>
+                            </div>
+                            <div class="soft-card">
+                                <i class='bx bxs-time-five'></i>
+                                <h4 data-i18n="soft.5.t">Time Management</h4>
+                                <p data-i18n="soft.5.d">Consistent delivery across simultaneous academic and freelance tasks.</p>
+                            </div>
+                            <div class="soft-card">
+                                <i class='bx bxs-bulb'></i>
+                                <h4 data-i18n="soft.6.t">Creativity</h4>
+                                <p data-i18n="soft.6.d">Sharp eye for layout hierarchy, typography, and color balance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PORTFOLIO SECTION ==================== -->
+    <section class="section-space" id="portfolio">
+        <div class="container">
+            <div class="section-head" data-reveal="up">
+                <div>
+                    <h2 class="section-title-main" data-i18n="port.title">Latest <span class="font-editorial">Projects</span></h2>
+                </div>
+                <p class="section-lead" data-i18n="port.lead">
+                    Click any card to view full mockups, videos, and project details.
+                </p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="editorial-filters" data-reveal="up">
+                <button type="button" class="filter-tab port-filter-btn active" data-filter="all" data-i18n="port.f.all">All (27)</button>
+                <button type="button" class="filter-tab port-filter-btn" data-filter="web" data-i18n="port.f.web">Web &amp; Mobile App</button>
+                <button type="button" class="filter-tab port-filter-btn" data-filter="app" data-i18n="port.f.app">Social Media</button>
+                <button type="button" class="filter-tab port-filter-btn" data-filter="design" data-i18n="port.f.design">Poster &amp; Print</button>
+                <button type="button" class="filter-tab port-filter-btn" data-filter="packaging" data-i18n="port.f.packaging">Packaging</button>
+                <button type="button" class="filter-tab port-filter-btn" data-filter="animasi" data-i18n="port.f.animasi">2D &amp; 3D Animation</button>
+            </div>
+
+            <div class="row g-4" data-reveal="up">
+                <!-- 6 HIGHLIGHTED WORKS (VISIBLE INITIALLY) -->
+
+                <!-- 1. Jejak Bangkalan Adventure -->
+                <div class="col-lg-4 col-md-6 port-item" data-category="web">
+                    <div class="work-card">
+                        <div class="work-media work-media-fit">
+                            <span class="work-cat-tag" data-i18n="tag.web">Web &amp; Mobile App</span>
+                            <img src="img/gamebangkalan1.png" alt="Jejak Bangkalan Adventure – Interactive Cultural Educational Web Game" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p1" data-fit="auto" data-url="https://game-jejakbangkalan.vercel.app/" data-cat-label="Web & Mobile App • HKI Educational Game" data-title="Jejak Bangkalan Adventure – Interactive Cultural Educational Web Game"
+                                    data-desc="Lead Creator, Visual Asset Designer, and Full-Stack Developer of Jejak Bangkalan Adventure, an HKI-registered web-based interactive educational adventure game promoting Bangkalan's historical sites and local wisdom. Visual assets, ornaments, and character interfaces were designed in CorelDRAW and coded in Visual Studio Code using React.js, JavaScript, and CSS, supported by a MySQL (Laragon) database for player login authentication, avatar selection (Sakera & Marlena), and progress tracking, then deployed on Vercel. Features a 10-level Bangkalan map across three gameplay modes—2D Adventure Platformer (Petualangan Sakera), Maze Quest (Labirin Heritage), and Underwater Diving (Ocean Adventure)—paired with Cultural Quizzes, a digital Learning Library (Pustaka Belajar), and a two-way Madurese–Indonesian Dictionary."
+                                    data-img="img/gamebangkalan1.png, img/gamebangkalan2.png, img/gamebangkalan3.png, img/gamebangkalan4.png, img/gamebangkalan5.png, img/gamebangkalan6.png, img/gamebangkalan7.png, img/gamebangkalan8.png, img/gamebangkalan9.png, img/gamebangkalan10.png, img/gamebangkalan11.png, img/gamebangkalan12.png, img/gamebangkalan13.png, img/gamebangkalan14.png, img/gamebangkalan15.png, img/gamebangkalan16.png, img/gamebangkalan17.png, img/gamebangkalan18.png, img/gamebangkalan19.png"
+                                    data-tech="img/corel.png, img/react js.png, img/js.png, img/css.png, img/mysql_.png, img/laragon.jpg, img/vscode.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.1.title">Jejak Bangkalan Adventure – Educational Web Game</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Jejak Bangkalan Heritage -->
+                <div class="col-lg-4 col-md-6 port-item" data-category="web">
+                    <div class="work-card">
+                        <div class="work-media work-media-fit">
+                            <span class="work-cat-tag" data-i18n="tag.web">Web &amp; Mobile App</span>
+                            <img src="img/jejak bangkalan1.png" alt="Jejak Bangkalan Heritage – Virtual Heritage & RAG AI Web Platform" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p2" data-fit="auto" data-url="https://jejakbangkalan.my.id/" data-cat-label="Web & Mobile App • Faculty Research & HKI" data-title="Jejak Bangkalan Heritage – Virtual Heritage & RAG AI Platform"
+                                    data-desc="Lead UI/UX Designer (Figma) and Full-Stack Developer for a Universitas Trunojoyo Madura faculty research platform registered for HKI Computer Program Copyright. Built end-to-end using React.js, JavaScript, CSS, Python, and MySQL (Laragon) to support digital safeguarding of Bangkalan's historical sites and local wisdom. Key features include a categorized cultural archive catalog, interactive 360° virtual tours, Leaflet.js spatial maps (Standard & Satellite), narrative audio guides, and a Gemini RAG-based Smart Assistant grounded in curated cultural archives."
+                                    data-img="img/jejak bangkalan1.png, img/jejak bangkalan2.png, img/jejak bangkalan3.png, img/jejak bangkalan4.png, img/jejak bangkalan5.png, img/jejak bangkalan6.png, img/jejak bangkalan7.png, img/jejak bangkalan8.png, img/jejak bangkalan9.png, img/jejak bangkalan10.png, img/jejak bangkalan11.png"
+                                    data-tech="img/figma.png, img/react js.png, img/js.png, img/css.png, img/mysql_.png, img/laragon.jpg, img/vscode.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.2.title">Jejak Bangkalan Heritage – Virtual Heritage Platform</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. AWAS 2.0 Driver Drowsiness Detection System -->
+                <div class="col-lg-4 col-md-6 port-item" data-category="web">
+                    <div class="work-card">
+                        <div class="work-media work-media-fit">
+                            <span class="work-cat-tag" data-i18n="tag.web">Web &amp; Mobile App</span>
+                            <img src="img/project awas2.png" alt="AWAS 2.0 – Computer Vision Driver Drowsiness Detection System" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p3" data-fit="auto" data-cat-label="Web & Mobile App • NESCO 3 Silver Medal 2" data-title="AWAS 2.0 – Computer Vision Driver Drowsiness Detection System" data-desc="Silver Medal 2 award-winning technology innovation at the National Essay Competition 3 (NESCO 3) hosted by PRISMA and Universitas Udayana, Bali. AWAS (Aplikasi Waspada Kantuk Berbasis Computer Vision) is a web-based real-time driver safety system built to prevent microsleep using standard cameras without specialized sensors. It analyzes facial landmarks via Eye Aspect Ratio (EAR), Mouth Aspect Ratio (MAR), and head pose (yaw, pitch, roll) to calculate Attention Score and Driver Safety Index (DSI) across four risk tiers (Safe, Caution, Warning, Critical) with instant audio-visual warnings. Expanded into AWAS 2.0 with Driver Dashboard, Live Monitor, Violation Logs, Trip History, Live Maps Tracking, Admin Panel, User Management, and PDF/Excel/CSV report exports. Built with PHP, React.js, JavaScript, Python, CSS, MySQL, Laragon, and Visual Studio Code."
+                                    data-img="img/project awas2.png, img/project awas1.png, img/project awas3.png, img/project awas4.png, img/project awas5.png, img/project awas6.png, img/project awas7.png" data-tech="img/php.png, img/react js.png, img/js.png, img/css.png, img/mysql_.png, img/laragon.jpg, img/vscode.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.3.title">AWAS 2.0 – Driver Drowsiness Detection System</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. School Calendar Design 2027 – SMK -->
+                <div class="col-lg-4 col-md-6 port-item" data-category="design">
+                    <div class="work-card">
+                        <div class="work-media work-media-fit">
+                            <span class="work-cat-tag" data-i18n="tag.design">Poster &amp; Print</span>
+                            <img src="img/kalender smk271.jpg" alt="School Calendar Design 2027 – SMK Ma'arif NU Prambon" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p4" data-fit="auto" data-cat-label="Poster & Print • Pure CorelDRAW X7" data-title="School Calendar Design 2027 – SMK Ma'arif NU Prambon" data-desc="A complete 6-sheet institutional wall calendar for 2027 designed purely from scratch in CorelDRAW X7 for SMK Ma'arif NU Prambon Sidoarjo (Accredited A). Each bi-monthly layout features a distinct color-coded theme highlighting the school profile, five vocational majors (Accounting, Digital Business, Visual Communication Design, Machining Engineering, and Automotive Engineering), student extracurriculars, industrial internship (PSG) partners, and graduate career pathways. Crafted with custom vector compositions, crisp typographic hierarchy, Masehi–Javanese–Hijri calendar grids, national holidays, and monthly prayer schedules ready for print production."
+                                    data-img="img/kalender smk271.jpg, img/kalender smk272.jpg, img/kalender smk273.jpg, img/kalender smk274.jpg, img/kalender smk275.jpg, img/kalender smk276.jpg" data-tech="img/corel.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.4.title">School Calendar Design 2027 – SMK Ma'arif NU Prambon</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Junior High School (SMP) Calendar Design 2027 -->
+                <div class="col-lg-4 col-md-6 port-item" data-category="design">
+                    <div class="work-card">
+                        <div class="work-media work-media-fit">
+                            <span class="work-cat-tag" data-i18n="tag.design">Poster &amp; Print</span>
+                            <img src="img/kalender smp 271.jpg" alt="Junior High School (SMP) Calendar Design 2027" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p5" data-fit="auto" data-cat-label="Poster & Print • Pure CorelDRAW X7" data-title="Junior High School (SMP) Calendar Design 2027" data-desc="A complete 6-sheet institutional wall calendar for 2027 designed purely from scratch in CorelDRAW X7 for Junior High School (SMP). Each bi-monthly layout features a cohesive color-coded theme showcasing the school profile, student activities, extracurricular programs, and academic highlights. Crafted with custom vector frames, balanced photo collages, crisp typographic hierarchy, Masehi–Javanese–Hijri calendar grids, national holidays, and monthly prayer schedules prepared for high-resolution print production."
+                                    data-img="img/kalender smp 271.jpg, img/kalender smp 272.jpg, img/kalender smp 273.jpg, img/kalender smp 274.jpg, img/kalender smp 275.jpg, img/kalender smp 276.jpg" data-tech="img/corel.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.5.title">Junior High School (SMP) Calendar Design 2027</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Coffee Shop UI/UX -->
+                <div class="col-lg-4 col-md-6 port-item" data-category="web">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.web">Web &amp; Mobile App</span>
+                            <img src="img/PORTOFOLIO01.png" alt="Coffee Ordering Application UI/UX Design" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p6" data-cat-label="Web & Mobile App" data-title="Coffee Ordering Application UI/UX Design" data-desc="A UI/UX design project for a coffee ordering application created in Figma with a focus on usability and comfortable user experience. Developed complete user flows, wireframes, and modern interfaces featuring intuitive navigation and a coffee-themed palette for an efficient ordering journey."
+                                    data-img="img/PORTOFOLIO01.png" data-tech="img/figma.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.6.title">Coffee Ordering Application UI/UX Design</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- REMAINING 21 PROJECTS (EXPANDABLE) -->
+
+                <!-- 7. Digital Library System -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="web">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.web">Web &amp; Mobile App</span>
+                            <img src="img/HP Elitebook Dragonfly.png" alt="Web-Based Digital Library Information System" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p7" data-cat-label="Web & Mobile App" data-title="Web-Based Digital Library Information System" data-desc="A web-based library information system for Universitas Trunojoyo built with PHP, HTML, CSS, JavaScript, and MySQL (Laragon) to streamline book borrowing and returns. Includes book search, reservation, barcode scanning, member management, borrowing reports, and an administrative dashboard for real-time library operations."
+                                    data-img="img/HP Elitebook Dragonfly.png, img/HP Elitebook Dragonfly2.png, img/Macbook_Air_Mockup_1.png, img/Macbook_Air_Mockup_2.png" data-tech="img/laragon.jpg, img/vscode.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.7.title">Web-Based Digital Library Information System</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. Code Breaker – Puzzle Educational Game -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="web">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.web">Web &amp; Mobile App</span>
+                            <img src="img/M034T0838 iPhone 16 Pro 02.png" alt="Code Breaker – Educational Coding Puzzle Game" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p8" data-cat-label="Web & Mobile App" data-title="Code Breaker – Educational Coding Puzzle Game" data-desc="A Unity-based educational game designed to help students learn programming fundamentals through interactive logic puzzles. Responsible for user interface (UI) development, feature implementation in Visual Studio Code, and visual asset design using CorelDRAW and Canva."
+                                    data-img="img/M034T0838 iPhone 16 Pro 02.png, img/M034T0838 iPhone 16 Pro 7.png, img/M034T0838 iPhone 16 Pro 55.png, img/HP Elitebook Dragonfly11.png, img/HP Elitebook Dragonfly12.png" data-tech="img/canva.png, img/corel.png, img/Unity-.png, img/vscode.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.8.title">Code Breaker – Educational Coding Puzzle Game</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9. School Calendar Design 2026 -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="design">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.design">Poster &amp; Print</span>
+                            <img src="img/Free_Calendar_Mockup_23.png" alt="School Calendar Design 2026" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p9" data-cat-label="Poster & Print" data-title="School Calendar Design 2026 – SMK Ma'arif NU Prambon" data-desc="Created in CorelDRAW X7 and presented via Adobe Photoshop mockups for SMK Ma'arif NU Prambon. Combines annual schedules, school activity photos, and brand colors with clean typography and visual hierarchy to support institutional information and promotion."
+                                    data-img="img/Free_Calendar_Mockup_23.png, img/Free A4 Letterhead Mockup1.png, img/Free A4 Letterhead Mockup2.png, img/Free A4 Letterhead Mockup3.png, img/Free A4 Letterhead Mockup5.png, img/Free A4 Letterhead Mockup6.png, img/Free A4 Letterhead Mockup7.png"
+                                    data-tech="img/corel.png, img/ps.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.9.title">School Calendar Design 2026</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10. Ratoe Madura Packaging -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="packaging">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.packaging">Packaging</span>
+                            <img src="img/Free Food Boxes Packaging Mockup.png" alt="Ratoe Madura Beverage Packaging Design" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p10" data-cat-label="Packaging" data-title="Ratoe Madura Beverage Packaging Design" data-desc="Packaging design for Ratoe Madura herbal drink blending modern composition with traditional heritage for young consumers. Built with CorelDRAW for visual identity and layout, and Adobe Photoshop for realistic product mockups."
+                                    data-img="img/Free Food Boxes Packaging Mockup.png, img/01.png" data-tech="img/corel.png, img/canva.png, img/ps.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.10.title">Ratoe Madura Beverage Packaging Design</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11. 3D Animation -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="animasi">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.animasi">2D &amp; 3D Animation</span>
+                            <img src="img/3D9.png" alt="3D Animation Project" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p11" data-cat-label="2D & 3D Animation" data-title="3D Animation Project" data-desc="3D animation and visualization crafted in Blender—covering modeling, texturing, lighting, animation, and rendering across marine/beach environments, interior scenes, and product commercials for immersive visual storytelling."
+                                    data-img="img/3D9.png, img/3D1.png, img/VID_20250731082601.mp4" data-tech="img/blend.png">
+                                    <i class='bx bx-play-circle'></i> <span data-i18n="port.watch">Inspect &amp; Watch</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.11.title">3D Animation Project</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 12. GARUDA App -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="web">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.web">Web &amp; Mobile App</span>
+                            <img src="img/Free-Floating-iPhone-13-Mockup-PSD.png" alt="GARUDA App" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p12" data-cat-label="Web & Mobile App" data-title="GARUDA – Public Universities Info App (UI/UX Design)" data-desc="Mobile application UI/UX design for GARUDA (Galeri Universitas Negeri Indonesia), an information platform for public universities across Indonesia. Designed with Figma, Canva, PowerPoint, and iSpring for modern, informative, and accessible campus exploration."
+                                    data-img="img/iMac-and-iPhone-Pro-Showcase-Screens-Free-psd-Mockup.png, img/Free-Floating-iPhone-13-Mockup-PSD.png, img/iPhone 12 Mockup.png, img/iPhone 12 Mockup3.png, img/iPhone 12 Mockup1.png, img/iPhone 12 Mockup2.png"
+                                    data-tech="img/figma.png, img/canva.png, img/ppt.png, img/ispring-logo.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.12.title">GARUDA – Public Universities Info App</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 13. Personal Portfolio Website -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="web">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.web">Web &amp; Mobile App</span>
+                            <img src="img/A1.png" alt="Personal Portfolio Website" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p13" data-cat-label="Web & Mobile App" data-title="Personal Portfolio Website" data-desc="Personal portfolio website developed using HTML, CSS, and JavaScript to showcase projects, skills, experiences, and certifications as a structured personal branding platform."
+                                    data-img="img/A1.png, img/A5.png, img/A2.png, img/A3.png, img/A4.png" data-tech="img/vscode.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.13.title">Personal Portfolio Website</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 14. Instagram Feed Design -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="app">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.app">Social Media</span>
+                            <img src="img/Free_K_Mockups_iPhone_15_Pro.png" alt="Instagram Feed Design" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p14" data-cat-label="Social Media" data-title="Instagram Feed Design System" data-desc="Modular Instagram feed template system built for clear messaging, announcements, and digital posters with strong visual consistency and readability."
+                                    data-img="img/Free_K_Mockups_iPhone_15_Pro.png, img/Poster_Mockup_1.png, img/Poster_Mockup_2.png, img/Poster_on_Concrete_Background_Mockup_11.png, img/Poster_on_Concrete_Background_Mockup_22.png, img/B1.png, img/B2.png, img/B3.png, img/B4.png, img/B5.png, img/B6.png, img/B7.png, img/B8.png, img/B9.png"
+                                    data-tech="img/canva.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.14.title">Instagram Feed Design System</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 15. Instagram Carousel 1 -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="app">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.app">Social Media</span>
+                            <img src="img/PORTOFOLIO10.png" alt="Instagram Carousel Feed Design 1" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p15" data-cat-label="Social Media" data-title="Instagram Carousel Feed Design — Promo Series" data-desc="Store promotion Instagram carousel feed designs emphasizing clean layouts, visual consistency, and scannable promotional copy."
+                                    data-img="img/PORTOFOLIO10.png, img/PORTOFOLIO02.png" data-tech="img/canva.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.15.title">Instagram Carousel Feed — Promo Series</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 16. Instagram Carousel 2 -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="app">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.app">Social Media</span>
+                            <img src="img/PORTOFOLIO03.png" alt="Instagram Carousel Feed Design 2" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p16" data-cat-label="Social Media" data-title="Instagram Carousel Feed Design — Brand Edition" data-desc="Promotional carousel feed crafted with CorelDRAW and Canva for consistent product storytelling and high engagement."
+                                    data-img="img/PORTOFOLIO03.png" data-tech="img/canva.png, img/corel.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.16.title">Instagram Carousel Feed — Brand Edition</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 17. Instagram Carousel 3 -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="app">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.app">Social Media</span>
+                            <img src="img/PORTOFOLIO04.png" alt="Instagram Carousel Feed Design 3" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p17" data-cat-label="Social Media" data-title="Instagram Carousel Feed Design — Campaign" data-desc="Structured campaign carousel designed for store promotion with balanced typography, grid alignment, and clear visual hierarchy."
+                                    data-img="img/PORTOFOLIO04.png" data-tech="img/canva.png, img/corel.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.17.title">Instagram Carousel Feed — Campaign</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 18. Book Cover Design -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="design">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.design">Poster &amp; Print</span>
+                            <img src="img/PORTOFOLIO05.jpg" alt="Book Cover Design" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p18" data-cat-label="Poster & Print" data-title="Book Cover Design" data-desc="Children's book cover and interior layout with a learning-to-read and coloring theme, using approachable illustrations and cheerful colors."
+                                    data-img="img/PORTOFOLIO05.jpg, img/PORTOFOLIO06.png, img/Free_Book_Mockup_1.png, img/open-book-mockup-on-velvet-chair-v4-isometric.png" data-tech="img/canva.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.18.title">Book Cover Design</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 19. Infographic Poster -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="design">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.design">Poster &amp; Print</span>
+                            <img src="img/02 A4 Poster Mockup On Concrete2.png" alt="Infographic Poster Design" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p19" data-cat-label="Poster & Print" data-title="Infographic Poster Design" data-desc="Infographic poster presenting information concisely and visually through custom illustrations, cohesive color palettes, and clean grids."
+                                    data-img="img/02 A4 Poster Mockup On Concrete2.png, img/03 A4 Poster Mockup On Concrete1.png, img/Poster_on_Concrete_Background_Mockup_3.png, img/Poster_on_Concrete_Background_Mockup_1.png" data-tech="img/ai.png, img/ibis.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.19.title">Infographic Poster Design</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 20. Pamphlet Design -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="design">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.design">Poster &amp; Print</span>
+                            <img src="img/Invitation Card Free Mockups.png" alt="Pamphlet Design" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p20" data-cat-label="Poster & Print" data-title="Pamphlet Design" data-desc="Informational pamphlet crafted with harmonious colors, supporting illustrations, and crisp layout hierarchy for effortless reading."
+                                    data-img="img/Invitation Card Free Mockups.png" data-tech="img/canva.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.20.title">Pamphlet Design</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 21. Wedding Invitation -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="design">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.design">Poster &amp; Print</span>
+                            <img src="img/Free paper postal packages mockup.png" alt="Wedding Invitation Design" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p21" data-cat-label="Poster & Print" data-title="Wedding Invitation Design" data-desc="Elegant wedding invitation suite combining couple illustrations, delicate floral accents, and soft tones arranged for clear event details."
+                                    data-img="img/Free paper postal packages mockup.png, img/Invitation - Greeting Card Mockup - By PuneDesign.png, img/Invitation - Greeting Card Mockup - By PuneDesign2.png, img/Invitation - Greeting Card Mockup - By PuneDesign3.png"
+                                    data-tech="img/corel.png, img/ps.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.21.title">Wedding Invitation Design</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 22. Banner Design -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="design">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.design">Poster &amp; Print</span>
+                            <img src="img/construction-banner-mockup.png" alt="Banner Design" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p22" data-cat-label="Poster & Print" data-title="Banner Design" data-desc="Event publication banner featuring structured information blocks and high legibility for outdoor and promotional display."
+                                    data-img="img/construction-banner-mockup.png, img/construction-banner-mockup1.png" data-tech="img/canva.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.22.title">Banner Design</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 23. Uaw Pancakes Packaging -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="packaging">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.packaging">Packaging</span>
+                            <img src="img/PORTOFOLIO07.jpg" alt="Uaw Pancakes Packaging Design" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p23" data-cat-label="Packaging" data-title="Uaw Pancakes Packaging Design" data-desc="Functional carry-ready packaging for Uaw Pancakes designed to reduce plastic usage, crafted in CorelDRAW for brand identity and layout, paired with realistic mockups in Adobe Photoshop."
+                                    data-img="img/PORTOFOLIO07.jpg" data-tech="img/corel.png, img/ps.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.23.title">Uaw Pancakes Packaging Design</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 24. Chili Sauce Logo & Label -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="packaging">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.packaging">Packaging</span>
+                            <img src="img/PORTOFOLIO09.jpg" alt="Chili Sauce Logo & Label Design" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p24" data-cat-label="Packaging" data-title="Chili Sauce Logo &amp; Packaging Design" data-desc="Final project from the East Java Provincial UPT Logo & Packaging Training. Designed a bold bottled chili sauce brand logo and label in Adobe Illustrator paired with realistic product mockups in Adobe Photoshop."
+                                    data-img="img/PORTOFOLIO09.jpg, img/PORTOFOLIO08.png" data-tech="img/ai.png, img/ps.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.24.title">Chili Sauce Logo &amp; Packaging Design</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 25. Chocolate Packaging -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="packaging">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.packaging">Packaging</span>
+                            <img src="img/PORTOFOLIO11.png" alt="Chocolate Packaging Design" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p25" data-cat-label="Packaging" data-title="Chocolate Packaging Design" data-desc="Refined chocolate packaging featuring clean layout structure and elegant tones to elevate product identity and premium appeal."
+                                    data-img="img/PORTOFOLIO11.png, img/Image0070.png" data-tech="img/corel.png, img/ps.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.25.title">Chocolate Packaging Design</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 26. Motion Graphic Event Opening -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="animasi">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.animasi">2D &amp; 3D Animation</span>
+                            <img src="img/M003T1516 B Macbook Mockup 09sep25.png" alt="Organizational Event Opening Motion Graphic Video" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p26" data-cat-label="2D & 3D Animation" data-title="Organizational Event Opening Motion Graphic Video" data-desc="Short motion graphic event opener created in After Effects combining logo animation, kinetic typography, and smooth transitions to set an energetic tone."
+                                    data-img="img/M003T1516 B Macbook Mockup 09sep25.png, img/M003T1516 C Macbook Mockup 09sep25.png, img/Desain tanpa judul (1).mp4" data-tech="img/ae.png">
+                                    <i class='bx bx-play-circle'></i> <span data-i18n="port.watch">Inspect &amp; Watch</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.26.title">Event Opening Motion Graphic Video</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 27. 3D Campus Building & Scene Modeling -->
+                <div class="col-lg-4 col-md-6 port-item port-extra" data-category="animasi">
+                    <div class="work-card">
+                        <div class="work-media">
+                            <span class="work-cat-tag" data-i18n="tag.animasi">2D &amp; 3D Animation</span>
+                            <img src="img/Macbook_Air_Mockup_411.png" alt="3D Campus Building & Scene Modeling" loading="lazy" decoding="async">
+                            <div class="work-overlay">
+                                <button type="button" class="work-open-btn portfolio-trigger" data-project-key="p27" data-cat-label="2D & 3D Animation" data-title="3D Campus Building &amp; Scene Modeling" data-desc="Three-dimensional campus architectural modeling and 360° visualization in Blender covering faculty buildings, the rectorate, language center, and surrounding environment through detailed modeling, texturing, lighting, and rendering."
+                                    data-img="img/Macbook_Air_Mockup_411.png, img/3D5.png, img/3D6.png, img/M003T1516 C Macbook Mockup 09sep2511.png, img/M003T1516 C Macbook Mockup 09sep2522.png, img/M003T1516 C Macbook Mockup 09sep2533.png" data-tech="img/blend.png">
+                                    <i class='bx bx-show'></i> <span data-i18n="port.inspect">Inspect Work</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <h4 data-i18n="p.27.title">3D Campus Building &amp; Scene Modeling</h4>
+                            <span class="work-arrow" onclick="this.closest('.work-card').querySelector('.portfolio-trigger').click()">
+                                <i class='bx bx-right-arrow-alt fs-5'></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progressive Expand Button -->
+            <div class="text-center mt-5">
+                <button type="button" class="btn-expand-bar" id="togglePortBtn">
+                    <span class="expand-label">Explore All Projects</span>
+                    <span class="expand-count">+21 Projects</span>
+                    <i class='bx bx-chevron-down'></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ACHIEVEMENTS & CERTIFICATES VAULT ==================== -->
+    <section class="section-space section-ice" id="certificates">
+        <div class="container">
+            <div class="section-head" data-reveal="up">
+                <div>
+                    <h2 class="section-title-main" data-i18n="cert.title">Achievements &amp; <span class="font-editorial">Certificates</span></h2>
+                </div>
+                <p class="section-lead" data-i18n="cert.lead">
+                    National essay medals, competency certifications, competitions, training, and organizational records.
+                </p>
+            </div>
+
+            <!-- Interactive Showcase Vault Card -->
+            <div class="achievement-vault-card" data-reveal="scale">
+                <div class="vault-accent-strip"></div>
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-7">
+                        <h3 class="mb-2" style="font-size: clamp(1.45rem, 2.5vw, 2rem);" data-i18n="cert.vaultTitle">
+                            National Competition, Competency, Training &amp; Organization Certificates
+                        </h3>
+                        <p class="mb-0" style="font-size: 0.93rem;" data-i18n="cert.vaultDesc">
+                            NESCO 3 Silver Medalist for the project &ldquo;AWAS: Inovasi Sistem Deteksi Kantuk Berbasis Computer Vision sebagai Solusi Keselamatan Berkendara di Era Digital Indonesia&rdquo; (Universitas Udayana, Bali), Multimedia Competency Certification, East Java
+                            Provincial Logo &amp; Packaging Training, 3D Interior Competency, Broadcast Internship, Poster Competitions, and Campus Organization Participation.
+                        </p>
+
+                        <div class="vault-meta-pills">
+                            <span class="vault-pill"><i class='bx bx-medal'></i> <span data-i18n="cert.pill1">NESCO 3 Silver Medal (AWAS)</span></span>
+                            <span class="vault-pill"><i class='bx bx-badge-check'></i> <span data-i18n="cert.pill2">Competency &amp; Training</span></span>
+                            <span class="vault-pill"><i class='bx bx-trophy'></i> <span data-i18n="cert.pill3">National &amp; Poster Competitions</span></span>
+                            <span class="vault-pill"><i class='bx bx-images'></i> <span data-i18n="cert.pill4">7 Collections</span></span>
+                        </div>
+
+                        <button type="button" class="btn-expand-bar" id="toggleCertBtn" aria-expanded="false" aria-controls="certExpandWrap">
+                            <span class="cert-btn-text">View Achievements &amp; Certificates</span>
+                            <span class="expand-count" id="certCountPill">7 Collections</span>
+                            <i class='bx bx-chevron-down'></i>
+                        </button>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <div class="vault-preview-stack" aria-hidden="true">
+                            <div class="vault-mini-card c1">
+                                <img src="img/upt.jpg" alt="" loading="lazy" decoding="async">
+                            </div>
+                            <div class="vault-mini-card c2">
+                                <img src="img/sertifnesco1.jpg" alt="" loading="lazy" decoding="async">
+                            </div>
+                            <div class="vault-mini-card c3">
+                                <img src="img/Sertifikat Lomba Poster Genbi.png" alt="" loading="lazy" decoding="async">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Smooth Expandable Drawer (Hidden Initially) -->
+            <div class="expand-drawer" id="certExpandWrap">
+                <div class="expand-drawer-inner">
+                    <div class="row g-4">
+                        <!-- Cert 1: NESCO 3 Silver Medalist -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="cert-card" onclick="openCertModal(this)">
+                                <div class="cert-thumb">
+                                    <span class="cert-slide-badge">3 Slides</span>
+                                    <img src="img/sertifnesco1.jpg" loading="lazy" decoding="async" data-slides="img/sertifnesco1.jpg, img/sertifnesco2.jpg, img/sertifnesco3.jpg" alt="Silver Medalist – National Essay Competition 3 (NESCO 3)">
+                                    <div class="cert-zoom-layer"><i class='bx bx-images'></i></div>
+                                </div>
+                                <div class="cert-text">
+                                    <h4 data-i18n="cert.1.t">Silver Medalist – National Essay Competition 3 (NESCO 3)</h4>
+                                    <span class="d-block mb-2 fst-italic" style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.48;" data-i18n="cert.1.q">
+                                        Project: &ldquo;AWAS: Inovasi Sistem Deteksi Kantuk Berbasis Computer Vision sebagai Solusi Keselamatan Berkendara di Era Digital Indonesia&rdquo;
+                                    </span>
+                                    <p data-i18n="cert.1.p">PRISMA × FTP Universitas Udayana, Bali • Sep 2026 • Team Leader</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cert 2 -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="cert-card" onclick="openImageModal(this.querySelector('img'))">
+                                <div class="cert-thumb">
+                                    <img src="img/sertif app.jpg" loading="lazy" decoding="async" alt="Multimedia Competency Certificate">
+                                    <div class="cert-zoom-layer"><i class='bx bx-zoom-in'></i></div>
+                                </div>
+                                <div class="cert-text">
+                                    <h4 data-i18n="cert.2.t">Multimedia Competency Certificate "Interactive Learning Media Application"</h4>
+                                    <p data-i18n="cert.2.p">SMK Ma'arif NU Prambon Sidoarjo</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cert 3 -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="cert-card" onclick="openImageModal(this.querySelector('img'))">
+                                <div class="cert-thumb">
+                                    <img src="img/upt.jpg" loading="lazy" decoding="async" alt="Certificate of Logo and Packaging Design Training">
+                                    <div class="cert-zoom-layer"><i class='bx bx-zoom-in'></i></div>
+                                </div>
+                                <div class="cert-text">
+                                    <h4 data-i18n="cert.3.t">Certificate of Logo and Packaging Design Training</h4>
+                                    <p>Pemerintah Prov. Jawa Timur • Dinas Pendidikan • UPT. PTKK</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cert 4 (Multi-slide) -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="cert-card" onclick="openCertModal(this)">
+                                <div class="cert-thumb">
+                                    <span class="cert-slide-badge">2 Slides</span>
+                                    <img src="img/Sertifikat Uji Kompetensi1.jpg" loading="lazy" decoding="async" data-slides="img/Sertifikat Uji Kompetensi1.jpg, img/Sertifikat Uji Kompetensi2.jpg" alt="3D Interior Design Project">
+                                    <div class="cert-zoom-layer"><i class='bx bx-images'></i></div>
+                                </div>
+                                <div class="cert-text">
+                                    <h4 data-i18n="cert.4.t">3D Interior Design Project</h4>
+                                    <p data-i18n="cert.4.p">SMK Ma'arif NU Prambon Sidoarjo</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cert 5 -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="cert-card" onclick="openImageModal(this.querySelector('img'))">
+                                <div class="cert-thumb">
+                                    <img src="img/magangmaja.jpg" loading="lazy" decoding="async" alt="Certificate of Internship">
+                                    <div class="cert-zoom-layer"><i class='bx bx-zoom-in'></i></div>
+                                </div>
+                                <div class="cert-text">
+                                    <h4 data-i18n="cert.5.t">Certificate of Internship</h4>
+                                    <p>PT. Radio Majapari Indah Suara Mojokerto</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cert 6 (Multi-slide) -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="cert-card" onclick="openCertModal(this)">
+                                <div class="cert-thumb">
+                                    <span class="cert-slide-badge">3 Slides</span>
+                                    <img src="img/Sertifikat Lomba Poster Genbi.png" loading="lazy" decoding="async" data-slides="img/Sertifikat Lomba Poster Genbi.png, img/Sertifikat Lomba Poster GPest.jpg, img/kalighrafi.jpg" alt="Certificate of Competition">
+                                    <div class="cert-zoom-layer"><i class='bx bx-images'></i></div>
+                                </div>
+                                <div class="cert-text">
+                                    <h4 data-i18n="cert.6.t">Certificate of Competition</h4>
+                                    <p data-i18n="cert.6.p">Campus &amp; General</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cert 7 (Multi-slide) -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="cert-card" onclick="openCertModal(this)">
+                                <div class="cert-thumb">
+                                    <span class="cert-slide-badge">2 Slides</span>
+                                    <img src="img/sertif1.png" loading="lazy" decoding="async" data-slides="img/sertif1.png, img/49.png" alt="Certificate of Participation">
+                                    <div class="cert-zoom-layer"><i class='bx bx-images'></i></div>
+                                </div>
+                                <div class="cert-text">
+                                    <h4 data-i18n="cert.7.t">Certificate of Participation</h4>
+                                    <p data-i18n="cert.7.p">Organization Experience</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section-space" id="contact">
+        <div class="container">
+            <div class="section-head" data-reveal="up">
+                <div>
+                    <h2 class="section-title-main" data-i18n="contact.title">Contact <span class="font-editorial">Me</span></h2>
+                </div>
+                <p class="section-lead" data-i18n="contact.lead">
+                    Reach out for design commissions, UI/UX, social media, or web projects.
+                </p>
+            </div>
+
+            <div class="contact-frame" data-reveal="up">
+                <div class="row g-0">
+                    <div class="col-lg-5">
+                        <div class="contact-dark-col d-flex flex-column justify-content-between">
+                            <div>
+                                <h3 data-i18n="contact.heading">Get in Touch</h3>
+                                <p data-i18n="contact.desc">
+                                    Feel free to reach out directly via email, WhatsApp, or social channels—or send a message through the form.
+                                </p>
+
+                                <div class="contact-row-item">
+                                    <i class='bx bx-phone'></i>
+                                    <div>
+                                        <small data-i18n="contact.phone">Phone / WhatsApp</small>
+                                        <a href="https://wa.me/6285748354268" target="_blank" rel="noopener">+62 857-4835-4268</a>
+                                    </div>
+                                </div>
+
+                                <div class="contact-row-item">
+                                    <i class='bx bx-envelope'></i>
+                                    <div>
+                                        <small>Email</small>
+                                        <a href="mailto:nesya271205@gmail.com">nesya271205@gmail.com</a>
+                                    </div>
+                                </div>
+
+                                <div class="contact-row-item">
+                                    <i class='bx bxl-instagram'></i>
+                                    <div>
+                                        <small>Instagram</small>
+                                        <a href="https://www.instagram.com/nsyanq__/" target="_blank" rel="noopener">@nsyanq__</a>
+                                    </div>
+                                </div>
+
+                                <div class="contact-row-item">
+                                    <i class='bx bxl-linkedin'></i>
+                                    <div>
+                                        <small>LinkedIn</small>
+                                        <a href="https://www.linkedin.com/in/neisya-nur-qoyimah-b9a3a0296/" target="_blank" rel="noopener">
+                                            Neisya Nur Qoyimah
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="contact-row-item">
+                                    <i class='bx bxl-github'></i>
+                                    <div>
+                                        <small>GitHub</small>
+                                        <a href="https://github.com/neisyanq" target="_blank" rel="noopener">github.com/neisyanq</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-4 pt-3 border-top border-light border-opacity-25">
+                                <a href="#" class="btn-editorial-red open-cv-trigger">
+                                    <i class='bx bx-file'></i> <span data-i18n="contact.cvBtn">Download / Preview CV</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="contact-form-col">
+                            <form id="contactForm" action="https://formspree.io/f/meoedgpo" method="POST">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="fullName" class="form-label label-editorial" data-i18n="form.name">Full Name</label>
+                                        <input type="text" id="fullName" name="name" class="form-control input-editorial" placeholder="Your full name" data-i18n-placeholder="form.namePh" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="emailAddr" class="form-label label-editorial" data-i18n="form.email">Email Address</label>
+                                        <input type="email" id="emailAddr" name="email" class="form-control input-editorial" placeholder="you@example.com" data-i18n-placeholder="form.emailPh" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="phoneNum" class="form-label label-editorial" data-i18n="form.phone">Mobile Number</label>
+                                        <input type="tel" id="phoneNum" name="phone" class="form-control input-editorial" placeholder="+62 8xx-xxxx-xxxx" data-i18n-placeholder="form.phonePh" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="emailSubj" class="form-label label-editorial" data-i18n="form.subject">Subject</label>
+                                        <input type="text" id="emailSubj" name="subject" class="form-control input-editorial" placeholder="Project inquiry / Collaboration" data-i18n-placeholder="form.subjectPh" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="yourMsg" class="form-label label-editorial" data-i18n="form.msg">Your Message</label>
+                                        <textarea id="yourMsg" name="message" rows="5" class="form-control input-editorial" placeholder="Share your project scope, timeline, or idea..." data-i18n-placeholder="form.msgPh" required></textarea>
+                                    </div>
+                                    <div class="col-12 mt-4">
+                                        <button type="submit" class="btn-editorial-primary w-100 py-3">
+                                            <span data-i18n="form.submit">Send Message</span> <i class='bx bx-send'></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-lg-4 text-center text-lg-start">
+                    <a href="#home" class="brand-mark text-white" style="color: #ffffff !important;">
+                        Neisya<span class="brand-square"></span>
+                    </a>
+                </div>
+                <div class="col-lg-5">
+                    <div class="footer-nav-links">
+                        <a href="#home" data-i18n="nav.home">Home</a>
+                        <a href="#about" data-i18n="nav.about">About</a>
+                        <a href="#education" data-i18n="nav.education">Education</a>
+                        <a href="#organization" data-i18n="nav.experience">Experience</a>
+                        <a href="#skills" data-i18n="nav.skills">Skills</a>
+                        <a href="#portfolio" data-i18n="nav.projects">Projects</a>
+                        <a href="#certificates" data-i18n="nav.achievements">Achievements</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 text-center text-lg-end">
+                    <a href="https://www.instagram.com/nsyanq__/" target="_blank" rel="noopener" class="text-white fs-5 me-3"><i class='bx bxl-instagram'></i></a>
+                    <a href="https://www.linkedin.com/in/neisya-nur-qoyimah-b9a3a0296/" target="_blank" rel="noopener" class="text-white fs-5 me-3"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://github.com/neisyanq" target="_blank" rel="noopener" class="text-white fs-5 me-3"><i class='bx bxl-github'></i></a>
+                    <a href="mailto:nesya271205@gmail.com" class="text-white fs-5"><i class='bx bx-envelope'></i></a>
+                </div>
+            </div>
+            <div class="footer-copy text-center" data-i18n="footer.copy">
+                Copyright &copy; 2022–2026 Neisya Nur Qoyimah. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button type="button" id="backToTop" aria-label="Back to top">
+        <i class='bx bx-up-arrow-alt'></i>
+    </button>
+
+    <!-- ==================== MODALS ==================== -->
+
+    <!-- 1. CV Options Modal -->
+    <div class="custom-modal" id="cvModal">
+        <div class="modal-panel text-center">
+            <button type="button" class="modal-x-btn" id="closeCvModal" aria-label="Close">&times;</button>
+            <div class="mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 58px; height: 58px; border-radius: 14px; background: var(--surface-sky); color: var(--blue-royal); font-size: 1.85rem;">
+                <i class='bx bxs-file-pdf'></i>
+            </div>
+            <h3 class="mb-2">Curriculum Vitae</h3>
+            <p class="mb-4" style="font-size: 0.92rem;" data-i18n="modal.cvDesc">Download the PDF directly or preview it inside this window.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="cv/CV-Neisya Nur Qoyimah.pdf" class="btn-editorial-primary" download>
+                    <i class='bx bx-download'></i> <span data-i18n="modal.cvDownload">Download PDF</span>
+                </a>
+                <a href="#" class="btn-editorial-outline" onclick="openPdfViewer('cv/CV-Neisya Nur Qoyimah.pdf'); return false;">
+                    <i class='bx bx-show'></i> <span data-i18n="modal.cvPreview">Preview Online</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. PDF Preview Modal -->
+    <div class="custom-modal" id="pdfViewerModal">
+        <div class="modal-panel pdf-modal-panel">
+            <div class="pdf-modal-top">
+                <h5><i class='bx bxs-file-pdf me-2'></i><span data-i18n="modal.pdfTitle">CV Preview — Neisya Nur Qoyimah</span></h5>
+                <button type="button" class="btn-close btn-close-white" id="closePdfModal" aria-label="Close"></button>
+            </div>
+            <div class="flex-grow-1 w-100 bg-secondary">
+                <iframe id="pdfFrame" src="" width="100%" height="100%" style="border: none;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Portfolio Detail Wide Modal -->
+    <div class="custom-modal" id="portfolioModal">
+        <div class="modal-panel project-modal-panel">
+            <button type="button" class="modal-x-btn" id="closePortfolioModal" aria-label="Close">&times;</button>
+
+            <div class="project-modal-layout">
+                <div class="project-media-pane">
+                    <div class="slideshow-stage" id="slideshowContainer"></div>
+                    <div class="slide-count-pill" id="projectSlideCounter">1 / 1</div>
+                </div>
+
+                <div class="project-info-pane">
+                    <span class="exp-tag is-red align-self-start mb-2" id="popupCategory">Featured Work</span>
+                    <h3 id="popupTitle">Project Title</h3>
+
+                    <div class="software-strip">
+                        <span data-i18n="modal.tools">Tools:</span>
+                        <div class="d-flex align-items-center gap-2 flex-wrap" id="techStackIcons"></div>
+                    </div>
+
+                    <div class="overview-label" data-i18n="modal.overview">Project Overview</div>
+                    <p id="popupDesc">Project description.</p>
+
+                    <div class="mt-auto pt-2 d-flex flex-wrap gap-2">
+                        <a href="#" target="_blank" rel="noopener" class="btn-editorial-red d-none" id="modalLiveLink">
+                            <i class='bx bx-globe'></i> <span data-i18n="modal.liveBtn">Visit Live Website</span>
+                        </a>
+                        <a href="#contact" class="btn-editorial-primary" id="modalDiscussBtn">
+                            <span data-i18n="modal.discussBtn">Discuss Similar Project</span> <i class='bx bx-right-arrow-alt'></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. Lightbox Modal (Certificates & Experience Photos) -->
+    <div class="custom-modal" id="simpleImageModal">
+        <button type="button" class="modal-x-btn" id="closeSimpleModal" style="position: fixed; top: 20px; right: 22px;" aria-label="Close">&times;</button>
+
+        <button type="button" class="lightbox-nav prev" id="lightboxPrev" onclick="changeCertSlide(-1)" aria-label="Previous image">
+            <i class='bx bx-chevron-left'></i>
+        </button>
+
+        <div class="lightbox-stage">
+            <img class="lightbox-img" id="simpleImage" src="" alt="Preview">
+            <div class="lightbox-counter" id="simplePageNum"></div>
+        </div>
+
+        <button type="button" class="lightbox-nav next" id="lightboxNext" onclick="changeCertSlide(1)" aria-label="Next image">
+            <i class='bx bx-chevron-right'></i>
+        </button>
+    </div>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <!-- Custom Motion, Bilingual (EN/ID) & Interaction Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
